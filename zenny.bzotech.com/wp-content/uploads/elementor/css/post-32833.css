@@ -1,0 +1,185 @@
+.elementor-32833 .elementor-element.elementor-element-79dd3077 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --margin-top: -30px;
+    --margin-bottom: -30px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-32833 .elementor-element.elementor-element-668729da {
+    --display: flex;
+    --gap: 30px 0px;
+    --row-gap: 30px;
+    --column-gap: 0px;
+    --padding-top: 40px;
+    --padding-bottom: 40px;
+    --padding-left: 30px;
+    --padding-right: 30px;
+}
+
+.elementor-32833 .elementor-element.elementor-element-4a8a4081 {
+    text-align: center;
+}
+
+.elementor-32833 .elementor-element.elementor-element-4a8a4081 .text-css-e {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.elementor-32833 .elementor-element.elementor-element-20d0ef7 .swiper-button-nav {
+    background-color: #F5F5F5;
+    width: 40px;
+    height: 40px;
+    border-style: none;
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-32833 .elementor-element.elementor-element-20d0ef7 .swiper-button-nav:hover {
+    background-color: #000000;
+    color: #FFFFFF;
+    border-style: none;
+}
+
+.elementor-32833 .elementor-element.elementor-element-20d0ef7>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-32833 .elementor-element.elementor-element-20d0ef7 .wslider-item {
+    padding: 5px 5px 5px 5px;
+    border-style: none;
+}
+
+.elementor-32833 .elementor-element.elementor-element-20d0ef7 .swiper-button-nav i {
+    line-height: 40px;
+    font-size: 22px;
+}
+
+.elementor-32833 .elementor-element.elementor-element-20d0ef7 .swiper-button-next {
+    right: 0px;
+}
+
+.elementor-32833 .elementor-element.elementor-element-20d0ef7 .swiper-button-prev {
+    left: 0px;
+}
+
+.elementor-32833 .elementor-element.elementor-element-180cac8c {
+    --display: flex;
+    --gap: 30px 0px;
+    --row-gap: 30px;
+    --column-gap: 0px;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: -15px;
+    --padding-top: 40px;
+    --padding-bottom: 40px;
+    --padding-left: 30px;
+    --padding-right: 30px;
+}
+
+.elementor-32833 .elementor-element.elementor-element-180cac8c:not(.elementor-motion-effects-element-type-background),
+.elementor-32833 .elementor-element.elementor-element-180cac8c>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #F2F1F1;
+}
+
+.elementor-32833 .elementor-element.elementor-element-68af1397 {
+    text-align: center;
+}
+
+.elementor-32833 .elementor-element.elementor-element-68af1397 .text-css-e {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.elementor-32833 .elementor-element.elementor-element-19950bd8 .item-product {
+    background-color: #FFFFFF;
+    padding: 20px 10px 20px 10px;
+    margin: 0px 0px 30px 0px;
+}
+
+.elementor-32833 .elementor-element.elementor-element-19950bd8>.elementor-widget-container {
+    margin: 0px 0px -20px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+@media(max-width:1200px) {
+    .elementor-32833 .elementor-element.elementor-element-79dd3077 {
+        --flex-direction: column;
+        --container-widget-width: 100%;
+        --container-widget-height: initial;
+        --container-widget-flex-grow: 0;
+        --container-widget-align-self: initial;
+        --flex-wrap-mobile: wrap;
+    }
+    .elementor-32833 .elementor-element.elementor-element-668729da {
+        --padding-top: 30px;
+        --padding-bottom: 30px;
+        --padding-left: 15px;
+        --padding-right: 15px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-4a8a4081 .text-css-e {
+        font-size: 20px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-20d0ef7 .wslider-item {
+        margin: 10px 0px 10px 0px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-20d0ef7 .swiper-button-nav {
+        width: 30px;
+        height: 30px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-20d0ef7 .swiper-button-nav i {
+        line-height: 30px;
+        font-size: 18px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-20d0ef7 .swiper-button-next {
+        right: -15px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-20d0ef7 .swiper-button-prev {
+        left: -15px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-180cac8c {
+        --padding-top: 30px;
+        --padding-bottom: 30px;
+        --padding-left: 15px;
+        --padding-right: 15px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-68af1397 .text-css-e {
+        font-size: 20px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-19950bd8 .item-product {
+        margin: 0px 0px 20px 0px;
+    }
+}
+
+@media(max-width:767px) {
+    .elementor-32833 .elementor-element.elementor-element-668729da {
+        --gap: 20px 0px;
+        --row-gap: 20px;
+        --column-gap: 0px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-4a8a4081 .text-css-e {
+        font-size: 18px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-20d0ef7 .wslider-item {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-180cac8c {
+        --gap: 20px 0px;
+        --row-gap: 20px;
+        --column-gap: 0px;
+    }
+    .elementor-32833 .elementor-element.elementor-element-68af1397 .text-css-e {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,25 @@
+.elementor-32898 .elementor-element.elementor-element-7e9c1dd {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 15px;
+    --padding-right: 15px;
+}
+
+.elementor-32898 .elementor-element.elementor-element-4bc2064 .swiper-button-nav {
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-32898 .elementor-element.elementor-element-4bc2064 .swiper-button-next {
+    right: -15px;
+}
+
+.elementor-32898 .elementor-element.elementor-element-4bc2064 .swiper-button-prev {
+    left: -15px;
+}
